@@ -1,0 +1,1274 @@
+{
+  "iconDefinitions": {
+    "angular-dark": {
+      "iconPath": "./dark/angular.svg"
+    },
+    "archive-dark": {
+      "iconPath": "./dark/archive.svg"
+    },
+    "assembly-dark": {
+      "iconPath": "./dark/assembly.svg"
+    },
+    "astro-dark": {
+      "iconPath": "./dark/astro.svg"
+    },
+    "audio-dark": {
+      "iconPath": "./dark/audio.svg"
+    },
+    "binary-dark": {
+      "iconPath": "./dark/binary.svg"
+    },
+    "c-dark": {
+      "iconPath": "./dark/c.svg"
+    },
+    "calendar-dark": {
+      "iconPath": "./dark/calendar.svg"
+    },
+    "clojure-dark": {
+      "iconPath": "./dark/clojure.svg"
+    },
+    "config-dark": {
+      "iconPath": "./dark/config.svg"
+    },
+    "cpp-dark": {
+      "iconPath": "./dark/cpp.svg"
+    },
+    "csharp-dark": {
+      "iconPath": "./dark/csharp.svg"
+    },
+    "css-dark": {
+      "iconPath": "./dark/css.svg"
+    },
+    "csv-dark": {
+      "iconPath": "./dark/csv.svg"
+    },
+    "dart-dark": {
+      "iconPath": "./dark/dart.svg"
+    },
+    "docker-dark": {
+      "iconPath": "./dark/docker.svg"
+    },
+    "elixir-dark": {
+      "iconPath": "./dark/elixir.svg"
+    },
+    "env-dark": {
+      "iconPath": "./dark/env.svg"
+    },
+    "erlang-dark": {
+      "iconPath": "./dark/erlang.svg"
+    },
+    "file-dark": {
+      "iconPath": "./dark/file.svg"
+    },
+    "folder-dark": {
+      "iconPath": "./dark/folder.svg"
+    },
+    "folder-open-dark": {
+      "iconPath": "./dark/folder-open.svg"
+    },
+    "font-dark": {
+      "iconPath": "./dark/font.svg"
+    },
+    "fsharp-dark": {
+      "iconPath": "./dark/fsharp.svg"
+    },
+    "git-dark": {
+      "iconPath": "./dark/git.svg"
+    },
+    "go-dark": {
+      "iconPath": "./dark/go.svg"
+    },
+    "graphql-dark": {
+      "iconPath": "./dark/graphql.svg"
+    },
+    "haskell-dark": {
+      "iconPath": "./dark/haskell.svg"
+    },
+    "html-dark": {
+      "iconPath": "./dark/html.svg"
+    },
+    "http-dark": {
+      "iconPath": "./dark/http.svg"
+    },
+    "image-dark": {
+      "iconPath": "./dark/image.svg"
+    },
+    "java-dark": {
+      "iconPath": "./dark/java.svg"
+    },
+    "javascript-dark": {
+      "iconPath": "./dark/javascript.svg"
+    },
+    "json-dark": {
+      "iconPath": "./dark/json.svg"
+    },
+    "julia-dark": {
+      "iconPath": "./dark/julia.svg"
+    },
+    "kotlin-dark": {
+      "iconPath": "./dark/kotlin.svg"
+    },
+    "latex-dark": {
+      "iconPath": "./dark/latex.svg"
+    },
+    "license-dark": {
+      "iconPath": "./dark/license.svg"
+    },
+    "lock-dark": {
+      "iconPath": "./dark/lock.svg"
+    },
+    "log-dark": {
+      "iconPath": "./dark/log.svg"
+    },
+    "lua-dark": {
+      "iconPath": "./dark/lua.svg"
+    },
+    "markdown-dark": {
+      "iconPath": "./dark/markdown.svg"
+    },
+    "nim-dark": {
+      "iconPath": "./dark/nim.svg"
+    },
+    "notebook-dark": {
+      "iconPath": "./dark/notebook.svg"
+    },
+    "ocaml-dark": {
+      "iconPath": "./dark/ocaml.svg"
+    },
+    "package-dark": {
+      "iconPath": "./dark/package.svg"
+    },
+    "pdf-dark": {
+      "iconPath": "./dark/pdf.svg"
+    },
+    "perl-dark": {
+      "iconPath": "./dark/perl.svg"
+    },
+    "php-dark": {
+      "iconPath": "./dark/php.svg"
+    },
+    "powershell-dark": {
+      "iconPath": "./dark/powershell.svg"
+    },
+    "python-dark": {
+      "iconPath": "./dark/python.svg"
+    },
+    "r-dark": {
+      "iconPath": "./dark/r.svg"
+    },
+    "react-dark": {
+      "iconPath": "./dark/react.svg"
+    },
+    "ruby-dark": {
+      "iconPath": "./dark/ruby.svg"
+    },
+    "rust-dark": {
+      "iconPath": "./dark/rust.svg"
+    },
+    "scala-dark": {
+      "iconPath": "./dark/scala.svg"
+    },
+    "shell-dark": {
+      "iconPath": "./dark/shell.svg"
+    },
+    "sql-dark": {
+      "iconPath": "./dark/sql.svg"
+    },
+    "svelte-dark": {
+      "iconPath": "./dark/svelte.svg"
+    },
+    "svg-dark": {
+      "iconPath": "./dark/svg.svg"
+    },
+    "swift-dark": {
+      "iconPath": "./dark/swift.svg"
+    },
+    "test-dark": {
+      "iconPath": "./dark/test.svg"
+    },
+    "typescript-dark": {
+      "iconPath": "./dark/typescript.svg"
+    },
+    "v-dark": {
+      "iconPath": "./dark/v.svg"
+    },
+    "video-dark": {
+      "iconPath": "./dark/video.svg"
+    },
+    "vim-dark": {
+      "iconPath": "./dark/vim.svg"
+    },
+    "vue-dark": {
+      "iconPath": "./dark/vue.svg"
+    },
+    "wasm-dark": {
+      "iconPath": "./dark/wasm.svg"
+    },
+    "xml-dark": {
+      "iconPath": "./dark/xml.svg"
+    },
+    "yaml-dark": {
+      "iconPath": "./dark/yaml.svg"
+    },
+    "zig-dark": {
+      "iconPath": "./dark/zig.svg"
+    },
+    "angular-light": {
+      "iconPath": "./light/angular.svg"
+    },
+    "archive-light": {
+      "iconPath": "./light/archive.svg"
+    },
+    "assembly-light": {
+      "iconPath": "./light/assembly.svg"
+    },
+    "astro-light": {
+      "iconPath": "./light/astro.svg"
+    },
+    "audio-light": {
+      "iconPath": "./light/audio.svg"
+    },
+    "binary-light": {
+      "iconPath": "./light/binary.svg"
+    },
+    "c-light": {
+      "iconPath": "./light/c.svg"
+    },
+    "calendar-light": {
+      "iconPath": "./light/calendar.svg"
+    },
+    "clojure-light": {
+      "iconPath": "./light/clojure.svg"
+    },
+    "config-light": {
+      "iconPath": "./light/config.svg"
+    },
+    "cpp-light": {
+      "iconPath": "./light/cpp.svg"
+    },
+    "csharp-light": {
+      "iconPath": "./light/csharp.svg"
+    },
+    "css-light": {
+      "iconPath": "./light/css.svg"
+    },
+    "csv-light": {
+      "iconPath": "./light/csv.svg"
+    },
+    "dart-light": {
+      "iconPath": "./light/dart.svg"
+    },
+    "docker-light": {
+      "iconPath": "./light/docker.svg"
+    },
+    "elixir-light": {
+      "iconPath": "./light/elixir.svg"
+    },
+    "env-light": {
+      "iconPath": "./light/env.svg"
+    },
+    "erlang-light": {
+      "iconPath": "./light/erlang.svg"
+    },
+    "file-light": {
+      "iconPath": "./light/file.svg"
+    },
+    "folder-light": {
+      "iconPath": "./light/folder.svg"
+    },
+    "folder-open-light": {
+      "iconPath": "./light/folder-open.svg"
+    },
+    "font-light": {
+      "iconPath": "./light/font.svg"
+    },
+    "fsharp-light": {
+      "iconPath": "./light/fsharp.svg"
+    },
+    "git-light": {
+      "iconPath": "./light/git.svg"
+    },
+    "go-light": {
+      "iconPath": "./light/go.svg"
+    },
+    "graphql-light": {
+      "iconPath": "./light/graphql.svg"
+    },
+    "haskell-light": {
+      "iconPath": "./light/haskell.svg"
+    },
+    "html-light": {
+      "iconPath": "./light/html.svg"
+    },
+    "http-light": {
+      "iconPath": "./light/http.svg"
+    },
+    "image-light": {
+      "iconPath": "./light/image.svg"
+    },
+    "java-light": {
+      "iconPath": "./light/java.svg"
+    },
+    "javascript-light": {
+      "iconPath": "./light/javascript.svg"
+    },
+    "json-light": {
+      "iconPath": "./light/json.svg"
+    },
+    "julia-light": {
+      "iconPath": "./light/julia.svg"
+    },
+    "kotlin-light": {
+      "iconPath": "./light/kotlin.svg"
+    },
+    "latex-light": {
+      "iconPath": "./light/latex.svg"
+    },
+    "license-light": {
+      "iconPath": "./light/license.svg"
+    },
+    "lock-light": {
+      "iconPath": "./light/lock.svg"
+    },
+    "log-light": {
+      "iconPath": "./light/log.svg"
+    },
+    "lua-light": {
+      "iconPath": "./light/lua.svg"
+    },
+    "markdown-light": {
+      "iconPath": "./light/markdown.svg"
+    },
+    "nim-light": {
+      "iconPath": "./light/nim.svg"
+    },
+    "notebook-light": {
+      "iconPath": "./light/notebook.svg"
+    },
+    "ocaml-light": {
+      "iconPath": "./light/ocaml.svg"
+    },
+    "package-light": {
+      "iconPath": "./light/package.svg"
+    },
+    "pdf-light": {
+      "iconPath": "./light/pdf.svg"
+    },
+    "perl-light": {
+      "iconPath": "./light/perl.svg"
+    },
+    "php-light": {
+      "iconPath": "./light/php.svg"
+    },
+    "powershell-light": {
+      "iconPath": "./light/powershell.svg"
+    },
+    "python-light": {
+      "iconPath": "./light/python.svg"
+    },
+    "r-light": {
+      "iconPath": "./light/r.svg"
+    },
+    "react-light": {
+      "iconPath": "./light/react.svg"
+    },
+    "ruby-light": {
+      "iconPath": "./light/ruby.svg"
+    },
+    "rust-light": {
+      "iconPath": "./light/rust.svg"
+    },
+    "scala-light": {
+      "iconPath": "./light/scala.svg"
+    },
+    "shell-light": {
+      "iconPath": "./light/shell.svg"
+    },
+    "sql-light": {
+      "iconPath": "./light/sql.svg"
+    },
+    "svelte-light": {
+      "iconPath": "./light/svelte.svg"
+    },
+    "svg-light": {
+      "iconPath": "./light/svg.svg"
+    },
+    "swift-light": {
+      "iconPath": "./light/swift.svg"
+    },
+    "test-light": {
+      "iconPath": "./light/test.svg"
+    },
+    "typescript-light": {
+      "iconPath": "./light/typescript.svg"
+    },
+    "v-light": {
+      "iconPath": "./light/v.svg"
+    },
+    "video-light": {
+      "iconPath": "./light/video.svg"
+    },
+    "vim-light": {
+      "iconPath": "./light/vim.svg"
+    },
+    "vue-light": {
+      "iconPath": "./light/vue.svg"
+    },
+    "wasm-light": {
+      "iconPath": "./light/wasm.svg"
+    },
+    "xml-light": {
+      "iconPath": "./light/xml.svg"
+    },
+    "yaml-light": {
+      "iconPath": "./light/yaml.svg"
+    },
+    "zig-light": {
+      "iconPath": "./light/zig.svg"
+    }
+  },
+  "file": "file-dark",
+  "folder": "folder-dark",
+  "folderExpanded": "folder-open-dark",
+  "rootFolder": "folder-dark",
+  "rootFolderExpanded": "folder-open-dark",
+  "fileExtensions": {
+    "7z": "archive-dark",
+    "aac": "audio-dark",
+    "aiff": "audio-dark",
+    "apk": "package-dark",
+    "asm": "assembly-dark",
+    "astro": "astro-dark",
+    "atom": "xml-dark",
+    "avi": "video-dark",
+    "avif": "image-dark",
+    "bash": "shell-dark",
+    "bat": "shell-dark",
+    "bib": "latex-dark",
+    "bin": "binary-dark",
+    "bmp": "image-dark",
+    "bz2": "archive-dark",
+    "c": "c-dark",
+    "c++": "cpp-dark",
+    "cc": "cpp-dark",
+    "cfg": "config-dark",
+    "cjs": "javascript-dark",
+    "class": "java-dark",
+    "clj": "clojure-dark",
+    "cljc": "clojure-dark",
+    "cljs": "clojure-dark",
+    "cls": "latex-dark",
+    "cmd": "shell-dark",
+    "command": "shell-dark",
+    "component.ts": "angular-dark",
+    "conf": "config-dark",
+    "config": "config-dark",
+    "containerfile": "docker-dark",
+    "cpp": "cpp-dark",
+    "cs": "csharp-dark",
+    "csh": "shell-dark",
+    "css": "css-dark",
+    "csv": "csv-dark",
+    "csx": "csharp-dark",
+    "cts": "typescript-dark",
+    "cxx": "cpp-dark",
+    "d.ts": "typescript-dark",
+    "dart": "dart-dark",
+    "db": "sql-dark",
+    "deb": "package-dark",
+    "directive.ts": "angular-dark",
+    "dll": "binary-dark",
+    "doc": "file-dark",
+    "dockerfile": "docker-dark",
+    "docx": "file-dark",
+    "duckdb": "sql-dark",
+    "dylib": "binary-dark",
+    "editorconfig": "config-dark",
+    "edn": "clojure-dark",
+    "eex": "elixir-dark",
+    "ejs": "html-dark",
+    "env": "env-dark",
+    "eot": "font-dark",
+    "erb": "html-dark",
+    "erl": "erlang-dark",
+    "es6": "javascript-dark",
+    "ex": "elixir-dark",
+    "exe": "binary-dark",
+    "exs": "elixir-dark",
+    "fish": "shell-dark",
+    "flac": "audio-dark",
+    "fs": "fsharp-dark",
+    "fsi": "fsharp-dark",
+    "fsx": "fsharp-dark",
+    "gemspec": "ruby-dark",
+    "geojson": "json-dark",
+    "gif": "image-dark",
+    "gitattributes": "git-dark",
+    "gitignore": "git-dark",
+    "gitmodules": "git-dark",
+    "go": "go-dark",
+    "gql": "graphql-dark",
+    "graphql": "graphql-dark",
+    "graphqls": "graphql-dark",
+    "gz": "archive-dark",
+    "h": "c-dark",
+    "handlebars": "html-dark",
+    "hbs": "html-dark",
+    "heex": "elixir-dark",
+    "heic": "image-dark",
+    "hh": "cpp-dark",
+    "hpp": "cpp-dark",
+    "hrl": "erlang-dark",
+    "hs": "haskell-dark",
+    "htm": "html-dark",
+    "html": "html-dark",
+    "http": "http-dark",
+    "hxx": "cpp-dark",
+    "ico": "image-dark",
+    "ics": "calendar-dark",
+    "inc": "assembly-dark",
+    "ini": "config-dark",
+    "inl": "cpp-dark",
+    "ipynb": "notebook-dark",
+    "jade": "html-dark",
+    "jar": "java-dark",
+    "java": "java-dark",
+    "jl": "julia-dark",
+    "jpeg": "image-dark",
+    "jpg": "image-dark",
+    "js": "javascript-dark",
+    "json": "json-dark",
+    "json5": "json-dark",
+    "jsonc": "json-dark",
+    "jsonl": "json-dark",
+    "jsx": "react-dark",
+    "ksh": "shell-dark",
+    "kt": "kotlin-dark",
+    "kts": "kotlin-dark",
+    "leex": "elixir-dark",
+    "less": "css-dark",
+    "lhs": "haskell-dark",
+    "license": "license-dark",
+    "liquid": "html-dark",
+    "lock": "lock-dark",
+    "log": "log-dark",
+    "lua": "lua-dark",
+    "m4a": "audio-dark",
+    "m4v": "video-dark",
+    "markdown": "markdown-dark",
+    "md": "markdown-dark",
+    "mdb": "sql-dark",
+    "mdx": "markdown-dark",
+    "mid": "audio-dark",
+    "midi": "audio-dark",
+    "mjs": "javascript-dark",
+    "mkd": "markdown-dark",
+    "mkv": "video-dark",
+    "ml": "ocaml-dark",
+    "mli": "ocaml-dark",
+    "mov": "video-dark",
+    "mp3": "audio-dark",
+    "mp4": "video-dark",
+    "mpeg": "video-dark",
+    "mpg": "video-dark",
+    "mts": "typescript-dark",
+    "mustache": "html-dark",
+    "nasm": "assembly-dark",
+    "nim": "nim-dark",
+    "nimble": "nim-dark",
+    "nims": "nim-dark",
+    "njk": "html-dark",
+    "o": "binary-dark",
+    "obj": "binary-dark",
+    "ods": "csv-dark",
+    "odt": "file-dark",
+    "ogg": "audio-dark",
+    "opus": "audio-dark",
+    "otf": "font-dark",
+    "out": "log-dark",
+    "parquet": "csv-dark",
+    "pcss": "css-dark",
+    "pdf": "pdf-dark",
+    "php": "php-dark",
+    "php3": "php-dark",
+    "php4": "php-dark",
+    "php5": "php-dark",
+    "phps": "php-dark",
+    "phtml": "php-dark",
+    "pipe.ts": "angular-dark",
+    "pl": "perl-dark",
+    "plist": "xml-dark",
+    "pm": "perl-dark",
+    "png": "image-dark",
+    "pod": "perl-dark",
+    "postcss": "css-dark",
+    "ppt": "file-dark",
+    "pptx": "file-dark",
+    "properties": "config-dark",
+    "ps1": "powershell-dark",
+    "psd": "image-dark",
+    "psd1": "powershell-dark",
+    "psm1": "powershell-dark",
+    "pug": "html-dark",
+    "pxd": "python-dark",
+    "py": "python-dark",
+    "pyi": "python-dark",
+    "pyw": "python-dark",
+    "pyx": "python-dark",
+    "r": "r-dark",
+    "rake": "ruby-dark",
+    "rar": "archive-dark",
+    "rb": "ruby-dark",
+    "rest": "http-dark",
+    "rmd": "r-dark",
+    "rnw": "r-dark",
+    "rpm": "package-dark",
+    "rs": "rust-dark",
+    "rss": "xml-dark",
+    "rtf": "file-dark",
+    "ru": "ruby-dark",
+    "s": "assembly-dark",
+    "sass": "css-dark",
+    "sc": "scala-dark",
+    "scala": "scala-dark",
+    "scss": "css-dark",
+    "sh": "shell-dark",
+    "so": "binary-dark",
+    "spec.js": "test-dark",
+    "spec.jsx": "test-dark",
+    "spec.ts": "test-dark",
+    "spec.tsx": "test-dark",
+    "sql": "sql-dark",
+    "sqlite": "sql-dark",
+    "sqlite3": "sql-dark",
+    "sty": "latex-dark",
+    "styl": "css-dark",
+    "svelte": "svelte-dark",
+    "svg": "svg-dark",
+    "svgz": "svg-dark",
+    "swift": "swift-dark",
+    "tar": "archive-dark",
+    "tcsh": "shell-dark",
+    "test.js": "test-dark",
+    "test.jsx": "test-dark",
+    "test.ts": "test-dark",
+    "test.tsx": "test-dark",
+    "tex": "latex-dark",
+    "text": "file-dark",
+    "tgz": "archive-dark",
+    "tif": "image-dark",
+    "tiff": "image-dark",
+    "toml": "config-dark",
+    "ts": "typescript-dark",
+    "tsv": "csv-dark",
+    "tsx": "react-dark",
+    "ttf": "font-dark",
+    "twig": "html-dark",
+    "txt": "file-dark",
+    "v": "v-dark",
+    "vim": "vim-dark",
+    "vsh": "v-dark",
+    "vue": "vue-dark",
+    "wasm": "wasm-dark",
+    "wat": "wasm-dark",
+    "wav": "audio-dark",
+    "webm": "video-dark",
+    "webp": "image-dark",
+    "woff": "font-dark",
+    "woff2": "font-dark",
+    "xcf": "image-dark",
+    "xhtml": "html-dark",
+    "xls": "csv-dark",
+    "xlsx": "csv-dark",
+    "xml": "xml-dark",
+    "xsd": "xml-dark",
+    "xsl": "xml-dark",
+    "xslt": "xml-dark",
+    "xz": "archive-dark",
+    "yaml": "yaml-dark",
+    "yml": "yaml-dark",
+    "zig": "zig-dark",
+    "zip": "archive-dark",
+    "zsh": "shell-dark",
+    "zst": "archive-dark"
+  },
+  "fileNames": {
+    ".babelrc": "config-dark",
+    ".bash_profile": "shell-dark",
+    ".bashrc": "shell-dark",
+    ".dockerignore": "docker-dark",
+    ".editorconfig": "config-dark",
+    ".env": "env-dark",
+    ".env.development": "env-dark",
+    ".env.example": "env-dark",
+    ".env.local": "env-dark",
+    ".env.production": "env-dark",
+    ".env.sample": "env-dark",
+    ".env.test": "env-dark",
+    ".eslintignore": "config-dark",
+    ".eslintrc": "config-dark",
+    ".gitattributes": "git-dark",
+    ".gitconfig": "git-dark",
+    ".gitignore": "git-dark",
+    ".gitkeep": "git-dark",
+    ".gitmodules": "git-dark",
+    ".npmrc": "config-dark",
+    ".nvmrc": "config-dark",
+    ".prettierignore": "config-dark",
+    ".prettierrc": "config-dark",
+    ".profile": "shell-dark",
+    ".stylelintrc": "config-dark",
+    ".vimrc": "vim-dark",
+    ".zprofile": "shell-dark",
+    ".zshrc": "shell-dark",
+    "build.gradle": "package-dark",
+    "build.gradle.kts": "package-dark",
+    "bun.lock": "lock-dark",
+    "bun.lockb": "lock-dark",
+    "cargo.lock": "lock-dark",
+    "cargo.toml": "package-dark",
+    "changelog.md": "markdown-dark",
+    "cmakelists.txt": "package-dark",
+    "code_of_conduct.md": "markdown-dark",
+    "compose.yaml": "docker-dark",
+    "compose.yml": "docker-dark",
+    "composer.json": "package-dark",
+    "composer.lock": "lock-dark",
+    "containerfile": "docker-dark",
+    "contributing.md": "markdown-dark",
+    "copying": "license-dark",
+    "docker-compose.yaml": "docker-dark",
+    "docker-compose.yml": "docker-dark",
+    "dockerfile": "docker-dark",
+    "gemfile": "package-dark",
+    "gemfile.lock": "lock-dark",
+    "go.mod": "package-dark",
+    "go.sum": "lock-dark",
+    "jest.config.js": "test-dark",
+    "jsconfig.json": "config-dark",
+    "launch.json": "config-dark",
+    "licence": "license-dark",
+    "licence.md": "license-dark",
+    "license": "license-dark",
+    "license.md": "license-dark",
+    "makefile": "package-dark",
+    "mix.exs": "package-dark",
+    "notice": "license-dark",
+    "npm-shrinkwrap.json": "lock-dark",
+    "package-lock.json": "lock-dark",
+    "package.json": "package-dark",
+    "pipfile": "package-dark",
+    "pipfile.lock": "lock-dark",
+    "pnpm-lock.yaml": "lock-dark",
+    "poetry.lock": "lock-dark",
+    "pom.xml": "package-dark",
+    "pubspec.lock": "lock-dark",
+    "pubspec.yaml": "package-dark",
+    "pyproject.toml": "package-dark",
+    "pytest.ini": "test-dark",
+    "rakefile": "ruby-dark",
+    "readme": "markdown-dark",
+    "readme.md": "markdown-dark",
+    "requirements.txt": "package-dark",
+    "settings.json": "config-dark",
+    "tasks.json": "config-dark",
+    "tsconfig.json": "config-dark",
+    "uv.lock": "lock-dark",
+    "vitest.config.ts": "test-dark",
+    "yarn.lock": "lock-dark"
+  },
+  "languageIds": {
+    "asm": "assembly-dark",
+    "astro": "astro-dark",
+    "bat": "shell-dark",
+    "bibtex": "latex-dark",
+    "c": "c-dark",
+    "clojure": "clojure-dark",
+    "cpp": "cpp-dark",
+    "csharp": "csharp-dark",
+    "css": "css-dark",
+    "csv": "csv-dark",
+    "dart": "dart-dark",
+    "dockerfile": "docker-dark",
+    "elixir": "elixir-dark",
+    "erlang": "erlang-dark",
+    "fsharp": "fsharp-dark",
+    "git-commit": "git-dark",
+    "git-rebase": "git-dark",
+    "go": "go-dark",
+    "graphql": "graphql-dark",
+    "handlebars": "html-dark",
+    "haskell": "haskell-dark",
+    "html": "html-dark",
+    "http": "http-dark",
+    "ini": "config-dark",
+    "java": "java-dark",
+    "javascript": "javascript-dark",
+    "javascriptreact": "react-dark",
+    "json": "json-dark",
+    "jsonc": "json-dark",
+    "julia": "julia-dark",
+    "kotlin": "kotlin-dark",
+    "latex": "latex-dark",
+    "less": "css-dark",
+    "log": "log-dark",
+    "lua": "lua-dark",
+    "markdown": "markdown-dark",
+    "mdx": "markdown-dark",
+    "nim": "nim-dark",
+    "ocaml": "ocaml-dark",
+    "perl": "perl-dark",
+    "perl6": "perl-dark",
+    "php": "php-dark",
+    "plaintext": "file-dark",
+    "powershell": "powershell-dark",
+    "properties": "config-dark",
+    "python": "python-dark",
+    "r": "r-dark",
+    "razor": "html-dark",
+    "ruby": "ruby-dark",
+    "rust": "rust-dark",
+    "sass": "css-dark",
+    "scala": "scala-dark",
+    "scss": "css-dark",
+    "shellscript": "shell-dark",
+    "sql": "sql-dark",
+    "svelte": "svelte-dark",
+    "swift": "swift-dark",
+    "toml": "config-dark",
+    "tsv": "csv-dark",
+    "typescript": "typescript-dark",
+    "typescriptreact": "react-dark",
+    "v": "v-dark",
+    "viml": "vim-dark",
+    "vue": "vue-dark",
+    "wasm": "wasm-dark",
+    "xml": "xml-dark",
+    "xsl": "xml-dark",
+    "yaml": "yaml-dark",
+    "zig": "zig-dark"
+  },
+  "light": {
+    "file": "file-light",
+    "folder": "folder-light",
+    "folderExpanded": "folder-open-light",
+    "rootFolder": "folder-light",
+    "rootFolderExpanded": "folder-open-light",
+    "fileExtensions": {
+      "7z": "archive-light",
+      "aac": "audio-light",
+      "aiff": "audio-light",
+      "apk": "package-light",
+      "asm": "assembly-light",
+      "astro": "astro-light",
+      "atom": "xml-light",
+      "avi": "video-light",
+      "avif": "image-light",
+      "bash": "shell-light",
+      "bat": "shell-light",
+      "bib": "latex-light",
+      "bin": "binary-light",
+      "bmp": "image-light",
+      "bz2": "archive-light",
+      "c": "c-light",
+      "c++": "cpp-light",
+      "cc": "cpp-light",
+      "cfg": "config-light",
+      "cjs": "javascript-light",
+      "class": "java-light",
+      "clj": "clojure-light",
+      "cljc": "clojure-light",
+      "cljs": "clojure-light",
+      "cls": "latex-light",
+      "cmd": "shell-light",
+      "command": "shell-light",
+      "component.ts": "angular-light",
+      "conf": "config-light",
+      "config": "config-light",
+      "containerfile": "docker-light",
+      "cpp": "cpp-light",
+      "cs": "csharp-light",
+      "csh": "shell-light",
+      "css": "css-light",
+      "csv": "csv-light",
+      "csx": "csharp-light",
+      "cts": "typescript-light",
+      "cxx": "cpp-light",
+      "d.ts": "typescript-light",
+      "dart": "dart-light",
+      "db": "sql-light",
+      "deb": "package-light",
+      "directive.ts": "angular-light",
+      "dll": "binary-light",
+      "doc": "file-light",
+      "dockerfile": "docker-light",
+      "docx": "file-light",
+      "duckdb": "sql-light",
+      "dylib": "binary-light",
+      "editorconfig": "config-light",
+      "edn": "clojure-light",
+      "eex": "elixir-light",
+      "ejs": "html-light",
+      "env": "env-light",
+      "eot": "font-light",
+      "erb": "html-light",
+      "erl": "erlang-light",
+      "es6": "javascript-light",
+      "ex": "elixir-light",
+      "exe": "binary-light",
+      "exs": "elixir-light",
+      "fish": "shell-light",
+      "flac": "audio-light",
+      "fs": "fsharp-light",
+      "fsi": "fsharp-light",
+      "fsx": "fsharp-light",
+      "gemspec": "ruby-light",
+      "geojson": "json-light",
+      "gif": "image-light",
+      "gitattributes": "git-light",
+      "gitignore": "git-light",
+      "gitmodules": "git-light",
+      "go": "go-light",
+      "gql": "graphql-light",
+      "graphql": "graphql-light",
+      "graphqls": "graphql-light",
+      "gz": "archive-light",
+      "h": "c-light",
+      "handlebars": "html-light",
+      "hbs": "html-light",
+      "heex": "elixir-light",
+      "heic": "image-light",
+      "hh": "cpp-light",
+      "hpp": "cpp-light",
+      "hrl": "erlang-light",
+      "hs": "haskell-light",
+      "htm": "html-light",
+      "html": "html-light",
+      "http": "http-light",
+      "hxx": "cpp-light",
+      "ico": "image-light",
+      "ics": "calendar-light",
+      "inc": "assembly-light",
+      "ini": "config-light",
+      "inl": "cpp-light",
+      "ipynb": "notebook-light",
+      "jade": "html-light",
+      "jar": "java-light",
+      "java": "java-light",
+      "jl": "julia-light",
+      "jpeg": "image-light",
+      "jpg": "image-light",
+      "js": "javascript-light",
+      "json": "json-light",
+      "json5": "json-light",
+      "jsonc": "json-light",
+      "jsonl": "json-light",
+      "jsx": "react-light",
+      "ksh": "shell-light",
+      "kt": "kotlin-light",
+      "kts": "kotlin-light",
+      "leex": "elixir-light",
+      "less": "css-light",
+      "lhs": "haskell-light",
+      "license": "license-light",
+      "liquid": "html-light",
+      "lock": "lock-light",
+      "log": "log-light",
+      "lua": "lua-light",
+      "m4a": "audio-light",
+      "m4v": "video-light",
+      "markdown": "markdown-light",
+      "md": "markdown-light",
+      "mdb": "sql-light",
+      "mdx": "markdown-light",
+      "mid": "audio-light",
+      "midi": "audio-light",
+      "mjs": "javascript-light",
+      "mkd": "markdown-light",
+      "mkv": "video-light",
+      "ml": "ocaml-light",
+      "mli": "ocaml-light",
+      "mov": "video-light",
+      "mp3": "audio-light",
+      "mp4": "video-light",
+      "mpeg": "video-light",
+      "mpg": "video-light",
+      "mts": "typescript-light",
+      "mustache": "html-light",
+      "nasm": "assembly-light",
+      "nim": "nim-light",
+      "nimble": "nim-light",
+      "nims": "nim-light",
+      "njk": "html-light",
+      "o": "binary-light",
+      "obj": "binary-light",
+      "ods": "csv-light",
+      "odt": "file-light",
+      "ogg": "audio-light",
+      "opus": "audio-light",
+      "otf": "font-light",
+      "out": "log-light",
+      "parquet": "csv-light",
+      "pcss": "css-light",
+      "pdf": "pdf-light",
+      "php": "php-light",
+      "php3": "php-light",
+      "php4": "php-light",
+      "php5": "php-light",
+      "phps": "php-light",
+      "phtml": "php-light",
+      "pipe.ts": "angular-light",
+      "pl": "perl-light",
+      "plist": "xml-light",
+      "pm": "perl-light",
+      "png": "image-light",
+      "pod": "perl-light",
+      "postcss": "css-light",
+      "ppt": "file-light",
+      "pptx": "file-light",
+      "properties": "config-light",
+      "ps1": "powershell-light",
+      "psd": "image-light",
+      "psd1": "powershell-light",
+      "psm1": "powershell-light",
+      "pug": "html-light",
+      "pxd": "python-light",
+      "py": "python-light",
+      "pyi": "python-light",
+      "pyw": "python-light",
+      "pyx": "python-light",
+      "r": "r-light",
+      "rake": "ruby-light",
+      "rar": "archive-light",
+      "rb": "ruby-light",
+      "rest": "http-light",
+      "rmd": "r-light",
+      "rnw": "r-light",
+      "rpm": "package-light",
+      "rs": "rust-light",
+      "rss": "xml-light",
+      "rtf": "file-light",
+      "ru": "ruby-light",
+      "s": "assembly-light",
+      "sass": "css-light",
+      "sc": "scala-light",
+      "scala": "scala-light",
+      "scss": "css-light",
+      "sh": "shell-light",
+      "so": "binary-light",
+      "spec.js": "test-light",
+      "spec.jsx": "test-light",
+      "spec.ts": "test-light",
+      "spec.tsx": "test-light",
+      "sql": "sql-light",
+      "sqlite": "sql-light",
+      "sqlite3": "sql-light",
+      "sty": "latex-light",
+      "styl": "css-light",
+      "svelte": "svelte-light",
+      "svg": "svg-light",
+      "svgz": "svg-light",
+      "swift": "swift-light",
+      "tar": "archive-light",
+      "tcsh": "shell-light",
+      "test.js": "test-light",
+      "test.jsx": "test-light",
+      "test.ts": "test-light",
+      "test.tsx": "test-light",
+      "tex": "latex-light",
+      "text": "file-light",
+      "tgz": "archive-light",
+      "tif": "image-light",
+      "tiff": "image-light",
+      "toml": "config-light",
+      "ts": "typescript-light",
+      "tsv": "csv-light",
+      "tsx": "react-light",
+      "ttf": "font-light",
+      "twig": "html-light",
+      "txt": "file-light",
+      "v": "v-light",
+      "vim": "vim-light",
+      "vsh": "v-light",
+      "vue": "vue-light",
+      "wasm": "wasm-light",
+      "wat": "wasm-light",
+      "wav": "audio-light",
+      "webm": "video-light",
+      "webp": "image-light",
+      "woff": "font-light",
+      "woff2": "font-light",
+      "xcf": "image-light",
+      "xhtml": "html-light",
+      "xls": "csv-light",
+      "xlsx": "csv-light",
+      "xml": "xml-light",
+      "xsd": "xml-light",
+      "xsl": "xml-light",
+      "xslt": "xml-light",
+      "xz": "archive-light",
+      "yaml": "yaml-light",
+      "yml": "yaml-light",
+      "zig": "zig-light",
+      "zip": "archive-light",
+      "zsh": "shell-light",
+      "zst": "archive-light"
+    },
+    "fileNames": {
+      ".babelrc": "config-light",
+      ".bash_profile": "shell-light",
+      ".bashrc": "shell-light",
+      ".dockerignore": "docker-light",
+      ".editorconfig": "config-light",
+      ".env": "env-light",
+      ".env.development": "env-light",
+      ".env.example": "env-light",
+      ".env.local": "env-light",
+      ".env.production": "env-light",
+      ".env.sample": "env-light",
+      ".env.test": "env-light",
+      ".eslintignore": "config-light",
+      ".eslintrc": "config-light",
+      ".gitattributes": "git-light",
+      ".gitconfig": "git-light",
+      ".gitignore": "git-light",
+      ".gitkeep": "git-light",
+      ".gitmodules": "git-light",
+      ".npmrc": "config-light",
+      ".nvmrc": "config-light",
+      ".prettierignore": "config-light",
+      ".prettierrc": "config-light",
+      ".profile": "shell-light",
+      ".stylelintrc": "config-light",
+      ".vimrc": "vim-light",
+      ".zprofile": "shell-light",
+      ".zshrc": "shell-light",
+      "build.gradle": "package-light",
+      "build.gradle.kts": "package-light",
+      "bun.lock": "lock-light",
+      "bun.lockb": "lock-light",
+      "cargo.lock": "lock-light",
+      "cargo.toml": "package-light",
+      "changelog.md": "markdown-light",
+      "cmakelists.txt": "package-light",
+      "code_of_conduct.md": "markdown-light",
+      "compose.yaml": "docker-light",
+      "compose.yml": "docker-light",
+      "composer.json": "package-light",
+      "composer.lock": "lock-light",
+      "containerfile": "docker-light",
+      "contributing.md": "markdown-light",
+      "copying": "license-light",
+      "docker-compose.yaml": "docker-light",
+      "docker-compose.yml": "docker-light",
+      "dockerfile": "docker-light",
+      "gemfile": "package-light",
+      "gemfile.lock": "lock-light",
+      "go.mod": "package-light",
+      "go.sum": "lock-light",
+      "jest.config.js": "test-light",
+      "jsconfig.json": "config-light",
+      "launch.json": "config-light",
+      "licence": "license-light",
+      "licence.md": "license-light",
+      "license": "license-light",
+      "license.md": "license-light",
+      "makefile": "package-light",
+      "mix.exs": "package-light",
+      "notice": "license-light",
+      "npm-shrinkwrap.json": "lock-light",
+      "package-lock.json": "lock-light",
+      "package.json": "package-light",
+      "pipfile": "package-light",
+      "pipfile.lock": "lock-light",
+      "pnpm-lock.yaml": "lock-light",
+      "poetry.lock": "lock-light",
+      "pom.xml": "package-light",
+      "pubspec.lock": "lock-light",
+      "pubspec.yaml": "package-light",
+      "pyproject.toml": "package-light",
+      "pytest.ini": "test-light",
+      "rakefile": "ruby-light",
+      "readme": "markdown-light",
+      "readme.md": "markdown-light",
+      "requirements.txt": "package-light",
+      "settings.json": "config-light",
+      "tasks.json": "config-light",
+      "tsconfig.json": "config-light",
+      "uv.lock": "lock-light",
+      "vitest.config.ts": "test-light",
+      "yarn.lock": "lock-light"
+    },
+    "languageIds": {
+      "asm": "assembly-light",
+      "astro": "astro-light",
+      "bat": "shell-light",
+      "bibtex": "latex-light",
+      "c": "c-light",
+      "clojure": "clojure-light",
+      "cpp": "cpp-light",
+      "csharp": "csharp-light",
+      "css": "css-light",
+      "csv": "csv-light",
+      "dart": "dart-light",
+      "dockerfile": "docker-light",
+      "elixir": "elixir-light",
+      "erlang": "erlang-light",
+      "fsharp": "fsharp-light",
+      "git-commit": "git-light",
+      "git-rebase": "git-light",
+      "go": "go-light",
+      "graphql": "graphql-light",
+      "handlebars": "html-light",
+      "haskell": "haskell-light",
+      "html": "html-light",
+      "http": "http-light",
+      "ini": "config-light",
+      "java": "java-light",
+      "javascript": "javascript-light",
+      "javascriptreact": "react-light",
+      "json": "json-light",
+      "jsonc": "json-light",
+      "julia": "julia-light",
+      "kotlin": "kotlin-light",
+      "latex": "latex-light",
+      "less": "css-light",
+      "log": "log-light",
+      "lua": "lua-light",
+      "markdown": "markdown-light",
+      "mdx": "markdown-light",
+      "nim": "nim-light",
+      "ocaml": "ocaml-light",
+      "perl": "perl-light",
+      "perl6": "perl-light",
+      "php": "php-light",
+      "plaintext": "file-light",
+      "powershell": "powershell-light",
+      "properties": "config-light",
+      "python": "python-light",
+      "r": "r-light",
+      "razor": "html-light",
+      "ruby": "ruby-light",
+      "rust": "rust-light",
+      "sass": "css-light",
+      "scala": "scala-light",
+      "scss": "css-light",
+      "shellscript": "shell-light",
+      "sql": "sql-light",
+      "svelte": "svelte-light",
+      "swift": "swift-light",
+      "toml": "config-light",
+      "tsv": "csv-light",
+      "typescript": "typescript-light",
+      "typescriptreact": "react-light",
+      "v": "v-light",
+      "viml": "vim-light",
+      "vue": "vue-light",
+      "wasm": "wasm-light",
+      "xml": "xml-light",
+      "xsl": "xml-light",
+      "yaml": "yaml-light",
+      "zig": "zig-light"
+    }
+  }
+}
