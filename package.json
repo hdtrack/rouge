@@ -1,0 +1,40 @@
+{
+  "name": "rouge",
+  "displayName": "Rouge",
+  "publisher": "hdtrack",
+  "description": "A muted red theme for VS Code.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "icon": "icon.png",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hdtrack/rouge.git"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Rouge Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dark.json"
+      },
+      {
+        "label": "Rouge Light",
+        "uiTheme": "vs",
+        "path": "./themes/light.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "rouge-icons",
+        "label": "Rouge Icons",
+        "path": "./icons/icon-theme.json"
+      }
+    ]
+  }
+}
