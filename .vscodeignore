@@ -1,0 +1,7 @@
+.vscode/**
+.git/**
+.gitignore
+.gitattributes
+.DS_Store
+**/.DS_Store
+*.vsix
